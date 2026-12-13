@@ -1,0 +1,86 @@
+PASS fa: boots, dir=rtl
+PASS fa: boot overlay removed
+PASS fa: no external requests
+PASS fa: QR url readable ✓ (self-test)
+PASS fa: QR wifi round-trip
+PASS fa: QR contact round-trip
+PASS fa: QR tel round-trip
+PASS fa: QR geo round-trip
+PASS fa: QR sms round-trip
+PASS fa: QR mail round-trip
+PASS fa: QR event round-trip
+PASS fa: QR text round-trip
+PASS fa: barcode ean13 400638133393 valid
+PASS fa: barcode ean13 4006381333932 rejected
+PASS fa: barcode ean8 9638507 valid
+PASS fa: barcode upca 03600029145 valid
+PASS fa: barcode upce 0425261 valid
+PASS fa: barcode code128 ABC-123 valid
+PASS fa: barcode code39 HELLO 39 valid
+PASS fa: barcode code93 CODE93 valid
+PASS fa: barcode codabar A12345B valid
+PASS fa: barcode itf 12345670 valid
+PASS fa: barcode itf 123 rejected
+PASS fa: barcode msi 123456 valid
+PASS fa: barcode datamatrix Hello DM valid
+PASS fa: barcode pdf417 Hello PDF417 valid
+PASS fa: barcode aztec Hello Aztec valid
+PASS fa: gallery scan decodes QR
+PASS fa: security badge shown
+PASS fa: open requires confirmation
+PASS fa: camera stream running
+PASS fa: back from scanner -> menu
+PASS fa: back at home twice -> exit
+PASS fa: language switch -> en
+PASS fa: dark theme applied
+PASS fa: settings persisted after reload
+PASS en: boots, dir=ltr
+PASS en: boot overlay removed
+PASS en: no external requests
+PASS en: QR url readable ✓ (self-test)
+PASS en: QR wifi round-trip
+PASS en: QR contact round-trip
+PASS en: QR tel round-trip
+PASS en: QR geo round-trip
+PASS en: QR sms round-trip
+PASS en: QR mail round-trip
+PASS en: QR event round-trip
+PASS en: QR text round-trip
+PASS en: barcode ean13 400638133393 valid
+PASS en: barcode ean13 4006381333932 rejected
+PASS en: barcode ean8 9638507 valid
+PASS en: barcode upca 03600029145 valid
+PASS en: barcode upce 0425261 valid
+PASS en: barcode code128 ABC-123 valid
+PASS en: barcode code39 HELLO 39 valid
+PASS en: barcode code93 CODE93 valid
+PASS en: barcode codabar A12345B valid
+PASS en: barcode itf 12345670 valid
+PASS en: barcode itf 123 rejected
+PASS en: barcode msi 123456 valid
+PASS en: barcode datamatrix Hello DM valid
+PASS en: barcode pdf417 Hello PDF417 valid
+PASS en: barcode aztec Hello Aztec valid
+PASS en: gallery scan decodes QR
+PASS en: security badge shown
+PASS en: open requires confirmation
+PASS en: camera stream running
+PASS en: back from scanner -> menu
+PASS en: back at home twice -> exit
+PASS en: language switch -> fa
+PASS en: dark theme applied
+PASS en: settings persisted after reload
+PASS scan fixture image qr
+PASS scan fixture image ean13
+PASS scan fixture image ean8
+PASS scan fixture image upca
+PASS scan fixture image code39
+PASS scan fixture image code128
+PASS scan fixture image itf
+PASS scan fixture image datamatrix
+PASS scan fixture image pdf417
+PASS scan fixture image aztec
+PASS legacy-API polyfilled boot
+PASS boot error screen shows message
+JS errors: []
+84/84 passed

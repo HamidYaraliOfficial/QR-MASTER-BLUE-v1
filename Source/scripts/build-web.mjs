@@ -1,0 +1,11 @@
+import * as esbuild from 'esbuild';
+import fs from 'node:fs';
+const out='dist/www';
+fs.rmSync('dist',{recursive:true,force:true});
+fs.mkdirSync(out+'/js',{recursive:true});
+await esbuild.build({entryPoints:['src/app.js'],bundle:true,minify:true,format:'iife',target:'chrome61',outfile:out+'/js/app.js',legalComments:'none'});
+await esbuild.build({entryPoints:['src/boot.js'],bundle:false,minify:true,target:'es5',outfile:out+'/js/boot.js'});
+await esbuild.build({entryPoints:['src/style.css'],bundle:true,minify:true,target:'chrome61',outfile:out+'/css/style.css',external:['fonts/*']});
+fs.copyFileSync('src/index.html',out+'/index.html');
+fs.mkdirSync(out+'/css/fonts',{recursive:true});for(const f of fs.readdirSync('src/fonts'))fs.copyFileSync('src/fonts/'+f,out+'/css/fonts/'+f);
+console.log('web built', fs.statSync(out+'/js/app.js').size,'bytes js');

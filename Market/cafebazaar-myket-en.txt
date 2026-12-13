@@ -1,0 +1,46 @@
+===== Store texts (English) =====
+Name: QR MASTER BLUE   (Persian name: کیوآر مستر بلو)
+
+Short description:
+Offline QR & barcode scanner and creator with link safety check
+
+Full description:
+QR MASTER BLUE scans and creates QR codes and barcodes — and does all core work without internet.
+
+SCAN
+• Camera or gallery image scanning
+• Continuous batch scanning with result list, duplicate handling and CSV export
+• QR, Data Matrix, Aztec, PDF417, EAN-13, EAN-8, UPC-A, Code 39, Code 128 and ITF
+• Torch, camera flip and zoom (when the device supports them)
+
+CREATE QR
+• Text, URL, phone, e-mail, SMS, Wi-Fi, contact (vCard), location and calendar event
+• Custom colors, error-correction level, size and logo
+• Automatic quality check: every code is re-read and gets a score with fix suggestions
+• Save as PNG
+
+CREATE BARCODES
+• 13 formats incl. EAN, UPC, Code 128, Code 39, ITF, Data Matrix, PDF417, Aztec
+• Per-standard validation and automatic check digits
+
+SAFETY
+• QR Security Guard: offline link heuristics (HTTP, IP address, shorteners, credentials in URL, look-alike domains…)
+• No link, call or SMS runs without your confirmation
+• Note: this is a basic check and cannot guarantee a link is safe or malicious
+
+MANAGE
+• History with search, filters, favorites and duplicate prevention
+• Tools: bulk generator (ZIP), check-digit calculator, URL analyzer, code comparator, QR quality lab, backup & restore, duplicate finder
+
+DETAILS
+• Persian (RTL) and English, light/dark themes, blue shades
+• Fully offline; no ads, no in-app purchases
+• Permissions: camera (scanning) and vibration (optional)
+• No data is collected or sent
+• Requires Android 7.0 or newer
+
+Developers: Hamid Yarali & Hamed Yarali
+
+Note for the store reviewer:
+Package com.hamidyarali.qrmasterblue · version 1.0.0 (versionCode 10000) · signed with a dedicated release key (RSA 4096, v1+v2+v3), not a debug key · permissions: CAMERA, VIBRATE only · no INTERNET permission · no data collection · original content, open-source libraries only.
+Quick test: Create → enter a URL → QR appears with quality score; Home → "Scan from gallery" → pick that image → result + security analysis.
